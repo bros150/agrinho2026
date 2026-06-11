@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroForte: Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <div class="score-board">Pontos: <span id="score">0</span></div>
+        
+        <div id="player" class="player"></div>
+        <div id="obstacle" class="obstacle"></div>
+        <div id="item" class="item"></div>
+        
+        <div class="floor"></div>
+        <div class="background-trees"></div>
+        
+        <div id="game-over-screen" class="hidden">
+            <h1>Fim de Jogo!</h1>
+            <p>Você ajudou a plantar o futuro.</p>
+            <button onclick="resetGame()">Jogar Novamente</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
